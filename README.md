@@ -7,7 +7,9 @@
 
 Hello! I'm a Full-Stack Developer from Franca-SP, currently pursuing a degree in Computer Science at Uni-Facef. My passion lies in back-end development, where I focus on building robust and scalable server-side solutions.
 
-I have a strong command of Python, recently completing a comprehensive training with the Flask framework. To further enhance my capabilities, I am actively studying Node.js and continuing to deepen my expertise in Java. My goal is to leverage these technologies to create efficient and impactful applications.
+I have a strong command of Python and Node.js, having recently completed two specializations focused on these ecosystems, covering comprehensive training in Flask, Django, Fastify, and Nest.js.
+
+Currently, I am expanding my skillset by learning frontend frameworks like Next.js and Angular. Simultaneously, I continue to deepen my expertise in the technologies I already master, such as Java Spring, Node.js, and Python. My goal is to leverage these technologies to create efficient, impactful and scalable applications.
 </div>
 
   
