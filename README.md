@@ -21,20 +21,29 @@ These are the technologies I have the most experience with:
   #### 
   ### Backend:    
   
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,nest,python,flask,django,golang,spring" height="40" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nest,python,flask,django,golang,spring" height="40" />
   
   #### 
   ### Frontend: 
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,next,angular,tailwind,bootstrap" height="40" />
+  <img src="https://skillicons.dev/icons?i=react,next,angular,tailwind,bootstrap" height="40" />
   
   #### 
   ### Database: 
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,redis,sqlite,postgres,supabase,oracle" height="40" />
+  <img src="https://skillicons.dev/icons?i=mongodb,redis,sqlite,postgres,supabase,oracle" height="40" />
   
   
   #### 
   ### Cloud & DevOps: 
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=aws,docker,kubernetes,githubactions" height="40" />
+  <img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,docker,kubernetes,jenkins,githubactions" height="40" />
+
+  #### 
+  ### AI: 
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/huggingface.png" height="40" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/langchain_icon.png" height="40" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/tensorflow.png" height="40" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/claude_code.png" height="40" />
+
+  
 
   ####
   ### Certification:
@@ -56,7 +65,6 @@ These are the technologies I have the most experience with:
     <div align="center" margin=50em>
         <img height="190em" src="https://github-readme-stats-fast.vercel.app/api?username=LucasVizoto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
         <img height="190em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=LucasVizoto&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-        <img height="300"   src="https://github-readme-activity-graph.vercel.app/graph?username=LucasVizoto&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true"/>
     </div>
 
 
